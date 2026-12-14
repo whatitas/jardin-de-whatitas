@@ -1,21 +1,21 @@
 {
 	"nodes":[
-		{"id":"7000455e8e1e3bc9","x":-232,"y":1178,"width":250,"height":60,"type":"text","text":"estilo de organización"},
-		{"id":"fe87a6d11ed6e6dc","x":-267,"y":1238,"width":178,"height":178,"type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214005451.png"},
-		{"id":"3c53ffe1c5e84a0a","x":-89,"y":1238,"width":111,"height":226,"type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214005316.png"},
-		{"id":"69be47bc6de8a8fa","x":-232,"y":1416,"width":142,"height":142,"type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214005521.png"},
-		{"id":"1bc85a19371fb7a9","x":-598,"y":183,"width":250,"height":60,"type":"text","text":"estilo cover\n"},
+		{"id":"7000455e8e1e3bc9","type":"text","text":"estilo de organización","x":-232,"y":1178,"width":250,"height":60},
+		{"id":"fe87a6d11ed6e6dc","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214005451.png","x":-267,"y":1238,"width":178,"height":178},
+		{"id":"3c53ffe1c5e84a0a","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214005316.png","x":-89,"y":1238,"width":111,"height":226},
+		{"id":"69be47bc6de8a8fa","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214005521.png","x":-232,"y":1416,"width":142,"height":142},
+		{"id":"1bc85a19371fb7a9","type":"text","text":"estilo cover\n","x":-598,"y":183,"width":250,"height":60},
 		{"id":"85538a570b47fc89","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214004352.png","x":-348,"y":73,"width":221,"height":221},
 		{"id":"d1505e2f7081872d","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214004248.png","x":-506,"y":243,"width":158,"height":316},
 		{"id":"48a0527972d9559d","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214004319.png","x":-348,"y":294,"width":135,"height":189},
 		{"id":"b193b3908d496998","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214004448.png","x":-598,"y":-133,"width":253,"height":316},
-		{"id":"350bddfa512f3b18","x":-787,"y":54,"width":189,"height":189,"type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214005049.png"},
-		{"id":"4e599967a8173256","x":-822,"y":243,"width":316,"height":113,"type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214005221.png"},
-		{"id":"b3f7ae0d0615ca8c","x":-692,"y":356,"width":178,"height":316,"type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214004821.png"},
-		{"id":"9367e9a99bcff939","x":-345,"y":-80,"width":153,"height":153,"type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214005747.png"},
-		{"id":"aafa7ccf4105d010","x":-126,"y":-41,"width":351,"height":76,"type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214011119.png"},
-		{"id":"4a9f67c097f87514","x":-48,"y":36,"width":196,"height":147,"type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214012126.png"},
-		{"id":"b7fb6b7f18755deb","x":-105,"y":183,"width":310,"height":400,"type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214011459.png"}
+		{"id":"350bddfa512f3b18","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214005049.png","x":-787,"y":54,"width":189,"height":189},
+		{"id":"4e599967a8173256","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214005221.png","x":-822,"y":243,"width":316,"height":113},
+		{"id":"b3f7ae0d0615ca8c","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214004821.png","x":-692,"y":356,"width":178,"height":316},
+		{"id":"9367e9a99bcff939","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214005747.png","x":-345,"y":-80,"width":153,"height":153},
+		{"id":"aafa7ccf4105d010","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214011119.png","x":-126,"y":-41,"width":351,"height":76},
+		{"id":"4a9f67c097f87514","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214012126.png","x":-48,"y":36,"width":196,"height":147},
+		{"id":"b7fb6b7f18755deb","type":"file","file":"jardín de whatitas/ideas/anexos/Pasted image 20261214011459.png","x":-105,"y":183,"width":310,"height":399}
 	],
 	"edges":[]
 }
